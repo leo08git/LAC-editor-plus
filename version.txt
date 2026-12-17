@@ -1,1 +1,5 @@
-!!!beta1|release
+!!!beta1.1|Fixed project not saving objects.
+Fixed editor messages panel popping up when clicking on panels above it.
+Fixed displayed version number starting with "!!!".
+Added Trello to help section.
+Added version number on the left-bottom corner of the screen.
