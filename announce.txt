@@ -1,4 +1,4 @@
 Hi! Thank you for testing LAC editor plus.
 Please keep in mind it's in Open-Beta, expect bugs, glitches or even crashes.
-Report those to the official Discord server: https://discord.gg/GSXs7XvdBN
+Report those to the official Discord server, invite link present on the help tab.
 That will help improve the app for everyone, thank you!
