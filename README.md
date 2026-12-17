@@ -51,3 +51,7 @@ LAC Editor Plus is a fan-made project, it is not affiliated with, endorsed by, o
 I do not claim ownership of any of used game assets from Los Angeles Crimes Online.
 
 # [Releases](https://github.com/leo08git/LAC-editor-plus/releases)
+
+# Community
+[Trello](https://trello.com/b/HvvthX8H/laceditorplus)
+[Discord Server](https://discord.gg/E7zedPQkU)
