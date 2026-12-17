@@ -5,8 +5,7 @@ It's intention is to improve workflow for LACO map creators.
 
 ![Demo](./media/Banner1.jpg) 
 
-Scroll down to see what it offers.
-[Download Link]
+Scroll down to see what it offers or [check releases](https://github.com/leo08git/LAC-editor-plus/releases)
 
 # <div align=center> Why would I want this over the vanilla editor?</div>
 
@@ -44,7 +43,11 @@ Scroll down to see what it offers.
 # Heads up
 While the application is avaliable and feature-complete, I do not guarantee all features are properly polished and can cause bugs, glitches or even crashes.
 New features may be delayed until I consider the application stable enough to continue.
+Report bugs on the [LEP Discord server](https://discord.gg/GSXs7XvdBN)
+(LEP only has a Discord server for now.)
 
 # Disclaimer
 LAC Editor Plus is a fan-made project, it is not affiliated with, endorsed by, or sponsored by Mohammad Alizadeh.
 I do not claim ownership of any of used game assets from Los Angeles Crimes Online.
+
+# [Releases](https://github.com/leo08git/LAC-editor-plus/releases)
