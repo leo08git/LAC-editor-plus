@@ -1,14 +1,1 @@
-!!!beta1.2|- Fixed vehicles not storing color.
-- Fixed gizmo being prioritized over main UI panels.
-- Fixed grid lock not working after clicking on a UI panel, having to click it twice.
-- Fixed map being mirrored upon export. (Aswell corrected NPC rotations to match)
-- Fixed various object pivots.
-- Fixed node selection when double-clicking a UI panel.
-- Fixed importing map cancelling.
-- Fixed street light objects (No light / No coloring)
-- Added "Copy Map Content" option, copies the map text content directly to your clipboard.
-- Added "Allow Punch" & "Vehicle Collision" map setting.
-- Added "light distance" editor setting, stops rendering distant lights depending on distance.
-- Added "rendering distance" editor setting, self-explanatory.
-- Added lights to street lights.
-- Added fail-safe in the case of a corrupted editor settings file.
+!!!beta1.2|(Open repo to check changelog)
