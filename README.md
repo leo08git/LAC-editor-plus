@@ -50,6 +50,9 @@ Report bugs on the [LEP Discord server](https://discord.gg/GSXs7XvdBN)
 LAC Editor Plus is a fan-made project, it is not affiliated with, endorsed by, or sponsored by Mohammad Alizadeh.
 I do not claim ownership of any of used game assets from Los Angeles Crimes Online.
 
+Used addons:
+- [Godot Gizmo3D runtime port by chrisizeful](https://github.com/chrisizeful/Gizmo3D)
+
 # [Releases](https://github.com/leo08git/LAC-editor-plus/releases)
 
 # Community
