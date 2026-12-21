@@ -1,1 +1,2 @@
-!!!beta1.3|Fixed a lot of prefab-related bugs, open repo to see the full list.
+!!!beta1.31|Fixed a lot of prefab-related bugs, open repo to see the full list.
+fixed import map not working
