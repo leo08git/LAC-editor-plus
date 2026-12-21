@@ -1,1 +1,1 @@
-!!!beta1.2|(Open repo to check changelog)
+!!!beta1.3|Fixed a lot of prefab-related bugs, open repo to see the full list.
