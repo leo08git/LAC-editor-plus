@@ -1,2 +1,1 @@
-!!!beta1.3|Fixed a lot of prefab-related bugs, open repo to see the full list.
-1.31: fixed import map not working
+!!!beta2.0|Autosave, object identifiers, grouping and more! Check the GitHub for more info!
