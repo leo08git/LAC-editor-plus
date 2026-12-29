@@ -64,6 +64,7 @@ I do not claim ownership of any of used game assets from Los Angeles Crimes Onli
 
 Used addons:
 - [Godot Gizmo3D runtime port by chrisizeful](https://github.com/chrisizeful/Gizmo3D)
+
 Website used to create the gifs: https://ezgif.com/video-to-gif
 
 # [Releases](https://github.com/leo08git/LAC-editor-plus/releases)
