@@ -20,6 +20,11 @@ Scroll down to see what it offers or [check releases](https://github.com/leo08gi
 
 ![Demo](./media/MultiSelection.gif)   
 
+### Grouping
+<sub><i>I don't wanna re-select them everytime!!
+
+![Demo](./media/Grouping.gif)   
+
 ### Prefabs
 <sub><i>MINI-TANK THERE, MINK TANK HERE, HAAAAAAAAAAAAA!!!!!!!!!!!!!!!!!!
 
@@ -29,6 +34,13 @@ Scroll down to see what it offers or [check releases](https://github.com/leo08gi
 <sub><i>SO MANY DAMN OBJECTS, WHERE'S MY BELOVED MAXWELL!?
 
 ![Demo](./media/ObjectSearching.gif)  
+
+
+### Map object list
+<sub><i>MMMMmmmm where's that fella at??
+
+![Demo](./media/SceneList.jpg)  
+
 
 ### Live Map type editing
 <sub><i>I want gras... no, no, I want snow... no-
@@ -52,6 +64,7 @@ I do not claim ownership of any of used game assets from Los Angeles Crimes Onli
 
 Used addons:
 - [Godot Gizmo3D runtime port by chrisizeful](https://github.com/chrisizeful/Gizmo3D)
+Website used to create the gifs: https://ezgif.com/video-to-gif
 
 # [Releases](https://github.com/leo08git/LAC-editor-plus/releases)
 
