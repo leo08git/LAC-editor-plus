@@ -1,5 +1,5 @@
 # <div align=center>LAC Editor Plus</div>
-### <div align=center>Open Beta 1</div>
+### <div align=center>Open Beta</div>
 *Lac Editor Plus* is a 3D map editor for the mobile game [Los Angeles Crimes Online](https://play.google.com/store/apps/details?id=com.MA.LAC) made in Godot Engine.
 It's intention is to improve workflow for LACO map creators.
 
