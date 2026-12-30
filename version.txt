@@ -1,1 +1,2 @@
-!!!beta2.0|Autosave, object identifiers, grouping and more! Check the GitHub for more info!
+!!!beta2.1|Bug fixes, new update panel, new reference tag, check the full changelog on the repo.
+(beta 2.2 and forward will start to include full changelog as the new update UI panel is suitable for that)
